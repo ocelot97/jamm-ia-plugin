@@ -1,10 +1,20 @@
 {
   "name": "jamm-ia",
   "displayName": "Jamm IA",
-  "version": "1.0.0",
-  "description": "Italian professional firms and small shops in Claude: rules with sources, fee and deadline calculations, document reading and your firm's data, pseudonymised by Jamm.",
-  "author": { "name": "Jamm IA S.r.l.", "url": "https://jamm-ia.it" },
+  "version": "1.1.0",
+  "description": "Ready-made work for Italian professional firms and small shops: today's deadlines, document checks, fee notes and quotes, client meetings. Rules with sources; firm data pseudonymised by Jamm.",
+  "author": {
+    "name": "Jamm IA S.r.l.",
+    "url": "https://jamm-ia.it"
+  },
   "homepage": "https://jamm-ia.it/en/connector",
   "license": "LicenseRef-Proprietary",
-  "keywords": ["italy", "law", "tax", "payroll", "architects", "professional firms"]
+  "keywords": [
+    "italy",
+    "law",
+    "tax",
+    "payroll",
+    "architects",
+    "professional firms"
+  ]
 }
