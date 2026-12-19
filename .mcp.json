@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "jamm-ia": { "type": "http", "url": "https://mcp.jamm-ia.it/mcp" }
+  }
+}
