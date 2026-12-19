@@ -5,7 +5,7 @@ description: "Shop work for Italian salons and garages: appointments, customers,
 # Bottega (saloni, officine)
 
 - Appuntamenti e clienti: leggili e aggiungili con gli strumenti del gestionale e i permessi della persona.
-- Garanzia legale: calcola la fine con Jamm partendo dalla data di consegna; chiedi se il cliente è un privato o un'impresa.
+- Garanzia legale: calcola la fine con Jamm dalla data di consegna; chiedi se il cliente è un privato o un'impresa. Se il calcolo accetta anche la data del contratto, indicala quando è nota: serve a scegliere la versione della regola, non a spostare l'inizio della garanzia.
 - Officina: decodifica il numero di telaio con Jamm.
 - Fatture: calcola gli importi e, se richiesto, prepara il file XML (si scarica dalla Piattaforma).
 
