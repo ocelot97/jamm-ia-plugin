@@ -33,4 +33,4 @@ Lavori pronti per studi professionali e botteghe: la giornata, il controllo di u
 
 ## Help
 
-Documentation: https://jamm-ia.it/en/connector · Privacy: https://jamm-ia.it/privacy · Support: jamm.ia.public@gmail.com
+Documentation: https://jamm-ia.it/en/connector · Privacy: https://jamm-ia.it/privacy · Support: hello@jamm-ia.it
